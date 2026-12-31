@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>سوبر ماركت أبو بيشو</title>
+<meta name="claude:search" content="صفحة سوبر ماركت أبو بيشو بالعربي: أقسام المحل والعنوان وزر اتصال مباشر. تصميم بألوان دافية شبيه بيافطة المحل.">
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--ink:#1f2a5c;--red:#c8202f;--yellow:#ffc21a;--sky:#cdeaf5;--navy:#1f2a5c;--card:#fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#11172f;--ink:#eaf6fb;--card:#1f2a5c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#11172f;--ink:#eaf6fb;--card:#1f2a5c;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 1.1rem/1.7 Tajawal,Tahoma,sans-serif}
+header{background:var(--sky);color:var(--navy);text-align:center;padding:48px 20px 40px}
+h1{font:400 clamp(3.2rem,15vw,7rem)/1.15 Lalezar,Tahoma,sans-serif;color:var(--red)}
+header p{font-size:1.25rem;margin-bottom:24px}
+.awning{height:28px;background:radial-gradient(circle at 50% 0,var(--sky) 27px,transparent 28px) 0 0/56px 28px repeat-x}
+.btn{display:inline-block;background:var(--red);color:#fff;font-weight:700;text-decoration:none;padding:14px 32px;border-radius:40px;margin:4px}
+.btn.alt{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+a:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+main{max-width:760px;margin:auto;padding:32px 20px}
+h2{font:400 2.2rem Lalezar,Tahoma,sans-serif;margin-bottom:12px}
+ul{list-style:none;padding:0}
+li{box-shadow:0 0 0 1px var(--sky);background:var(--card);border-inline-start:8px solid var(--red);margin-bottom:10px;border-radius:8px}
+summary{display:flex;gap:16px;align-items:center;padding:16px 20px;cursor:pointer}
+summary::after{content:"+";margin-inline-start:auto;font-size:1.8rem}
+details[open] summary::after{content:"−"}
+.photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;padding:0 20px 16px}
+.photos img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px}
+li span{font-size:2rem}
+li b{font-size:1.3rem}
+footer{background:var(--navy);color:#fff;text-align:center;padding:36px 20px}
+footer h2{color:var(--yellow)}
+footer p{margin-bottom:18px}
+</style>
+</head>
+<body>
+<header>
+  <h1>أبو بيشو</h1>
+  <p>سوبر ماركت، طلبات بيتك كلها قريبة منك<br><strong>🛵 متاح توصيل</strong></p>
+  <a class="btn" href="tel:+201281424254">اتصل بينا</a>
+  <a class="btn" href="#order">اطلب أوردر</a>
+  <a class="btn alt" href="#sections">شوف الأقسام</a>
+</header>
+<div class="awning"></div>
+<main id="sections">
+  <h2>أقسام المحل</h2>
+  <ul>
+    <li><details><summary><span aria-hidden="true">🍗</span><b>لحوم ودواجن</b></summary><div class="photos"><p>الصور هتنزل قريب</p></div></details></li>
+    <li><details><summary><span aria-hidden="true">🧀</span><b>ألبان وجبن</b></summary><div class="photos"><p>الصور هتنزل قريب</p></div></details></li>
+    <li><details><summary><span aria-hidden="true">🍞</span><b>مخبوزات</b></summary><div class="photos"><p>الصور هتنزل قريب</p></div></details></li>
+    <li><details><summary><span aria-hidden="true">🧃</span><b>مشروبات وعصائر</b></summary><div class="photos"><p>الصور هتنزل قريب</p></div></details></li>
+    <li><details><summary><span aria-hidden="true">🍫</span><b>حلويات وسناكس</b></summary><div class="photos"><p>الصور هتنزل قريب</p></div></details></li>
+  </ul>
+  <h2 id="order" style="margin-top:32px">اطلب أوردر</h2>
+  <label for="o">اكتب طلبك واسمك وعنوانك</label>
+  <textarea id="o" rows="5" style="width:100%;font:inherit;padding:12px;border:2px solid var(--sky);border-radius:8px;background:var(--card);color:var(--ink);margin:8px 0"></textarea>
+  <a class="btn" id="send" href="https://wa.me/201281424254" target="_blank" rel="noopener">ابعت الطلب على واتساب</a>
+</main>
+<script>
+document.getElementById('o').addEventListener('input',function(){
+  document.getElementById('send').href='https://wa.me/201281424254?text='+encodeURIComponent('طلب جديد:\n'+this.value);
+});
+</script>
+<footer>
+  <h2>تعالى زورنا</h2>
+  <p>السواقي، نجع الصياغ، بجوار صيدلية الدكتور مايكل</p>
+  <a class="btn" href="https://wa.me/201281424254" target="_blank" rel="noopener">واتساب <bdi dir="ltr">012 8142 4254</bdi></a>
+</footer>
+</body>
+</html>
